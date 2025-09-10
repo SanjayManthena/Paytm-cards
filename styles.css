@@ -1,0 +1,106 @@
+body {
+  background: #f7f8fc;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  gap: 40px;
+  margin: 40px auto;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 36px;
+  box-shadow: 0 2px 16px rgb(0 0 0 / 6%);
+  padding: 28px 24px 35px 24px;
+  width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.card h2 {
+  font-size: 1.35em;
+  margin-bottom: 14px;
+  color: #212121;
+}
+
+.card-icons {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.icon-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 112px;
+  gap: 6px;
+}
+
+.icon-block img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 7px;
+}
+
+.icon-block div {
+  font-size: 1.02em;
+  text-align: center;
+  color: #282828;
+}
+
+.promo-bar {
+  display: flex;
+  align-items: center;
+  border-radius: 40px;
+  padding: 13px 20px;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.promo-bar.blue {
+  background: #00befe;
+  color: #fff;
+}
+.promo-bar.darkblue {
+  background: #092f67;
+  color: #fff;
+}
+
+.promo-icon img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: white;
+}
+
+.promo-content {
+  flex: 1;
+  font-size: 1.11em;
+  font-weight: 500;
+}
+
+.promo-btn {
+  border: 2px solid #fff;
+  border-radius: 26px;
+  background: transparent;
+  color: #fff;
+  padding: 10px 28px;
+  font-size: 1em;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s, color 0.2s;
+}
+
+.blue-btn:hover {
+  background: #00a4e2;
+}
+
+.darkblue-btn:hover {
+  background: #05448f;
+}
